@@ -1,0 +1,2 @@
+# React Native Starter
+A [project](https://livecodes.io/?x=https://github.com/bovik544-design/hace_code-3rd-/tree/gh-pages/src) created by [bovik544-design](https://github.com/bovik544-design) on [LiveCodes](https://livecodes.io).
